@@ -1,0 +1,23 @@
+[
+  {
+    "filename": "recording_20260320_092450_1.wav",
+    "sentence_id": 1,
+    "sentence_text": "The quick brown fox jumps over the lazy dog.",
+    "uploaded_at": "20260320_092450",
+    "file_size": 432044
+  },
+  {
+    "filename": "recording_20260320_094319_1.wav",
+    "sentence_id": 1,
+    "sentence_text": "The quick brown fox jumps over the lazy dog.",
+    "uploaded_at": "20260320_094319",
+    "file_size": 368684
+  },
+  {
+    "filename": "recording_20260320_094434_1.wav",
+    "sentence_id": 1,
+    "sentence_text": "The quick brown fox jumps over the lazy dog.",
+    "uploaded_at": "20260320_094434",
+    "file_size": 455084
+  }
+]

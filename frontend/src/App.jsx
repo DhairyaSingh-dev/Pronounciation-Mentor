@@ -41,6 +41,11 @@ function App() {
 
   // Handle mouse up (stop recording and upload)
   const handleRecordStop = async () => {
+    // Only attempt to stop and upload if we're actually recording
+    if (!isRecording) {
+      return;
+    }
+    
     try {
       const wavBlob = await stopRecording();
       await uploadRecording(wavBlob);
